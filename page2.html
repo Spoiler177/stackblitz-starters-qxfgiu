@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>PesaHub - Dashboard</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="PesaHub Dashboard - Manage your money, games, and lending activities" />
+    <link rel="stylesheet" href="styles.css" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+    <script type="module" src="script.js"></script>
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <i class="fas fa-coins"></i>
+          <span>PesaHub</span>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="/" class="nav-link">Home</a></li>
+          <li><a href="/page2.html" class="nav-link" aria-current="page">Dashboard</a></li>
+          <li><a href="#transactions" class="nav-link">Transactions</a></li>
+          <li><a href="#games" class="nav-link">Games</a></li>
+          <li><a href="#lending" class="nav-link">Lending</a></li>
+        </ul>
+        <div class="nav-actions">
+          <div class="user-profile">
+            <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop&crop=face" alt="User" class="profile-avatar" />
+            <span>John Doe</span>
+          </div>
+        </div>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Dashboard Content -->
+    <main class="dashboard">
+      <div class="container">
+        <!-- Dashboard Header -->
+        <div class="dashboard-header">
+          <h1>Welcome back, John! 👋</h1>
+          <p>Here's what's happening with your money today.</p>
+        </div>
+
+        <!-- Balance Cards -->
+        <div class="balance-section">
+          <div class="balance-card primary">
+            <div class="balance-info">
+              <span class="balance-label">Total Balance</span>
+              <span class="balance-amount">$2,847.63</span>
+              <span class="balance-change positive">+$127.50 this week</span>
+            </div>
+            <div class="balance-icon">
+              <i class="fas fa-wallet"></i>
+            </div>
+          </div>
+          
+          <div class="balance-card">
+            <div class="balance-info">
+              <span class="balance-label">Gaming Winnings</span>
+              <span class="balance-amount">$456.20</span>
+              <span class="balance-change positive">+$89.30 today</span>
+            </div>
+            <div class="balance-icon">
+              <i class="fas fa-trophy"></i>
+            </div>
+          </div>
+          
+          <div class="balance-card">
+            <div class="balance-info">
+              <span class="balance-label">Lending Returns</span>
+              <span class="balance-amount">$234.15</span>
+              <span class="balance-change positive">+$12.45 this month</span>
+            </div>
+            <div class="balance-icon">
+              <i class="fas fa-chart-line"></i>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Actions -->
+        <div class="quick-actions-section">
+          <h2>Quick Actions</h2>
+          <div class="quick-actions-grid">
+            <div class="action-card">
+              <div class="action-icon send">
+                <i class="fas fa-paper-plane"></i>
+              </div>
+              <h3>Send Money</h3>
+              <p>Transfer to friends & family</p>
+              <button class="btn-primary">Send Now</button>
+            </div>
+            
+            <div class="action-card">
+              <div class="action-icon play">
+                <i class="fas fa-gamepad"></i>
+              </div>
+              <h3>Play Games</h3>
+              <p>Win real money playing</p>
+              <button class="btn-primary">Play Now</button>
+            </div>
+            
+            <div class="action-card">
+              <div class="action-icon borrow">
+                <i class="fas fa-hand-holding-usd"></i>
+              </div>
+              <h3>Borrow Money</h3>
+              <p>Get instant loans</p>
+              <button class="btn-primary">Apply Now</button>
+            </div>
+            
+            <div class="action-card">
+              <div class="action-icon lend">
+                <i class="fas fa-piggy-bank"></i>
+              </div>
+              <h3>Lend Money</h3>
+              <p>Earn by lending</p>
+              <button class="btn-primary">Start Lending</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Recent Activity -->
+        <div class="activity-section">
+          <div class="section-header">
+            <h2>Recent Activity</h2>
+            <button class="btn-outline">View All</button>
+          </div>
+          
+          <div class="activity-list">
+            <div class="activity-item">
+              <div class="activity-icon received">
+                <i class="fas fa-arrow-down"></i>
+              </div>
+              <div class="activity-details">
+                <h4>Money Received</h4>
+                <p>From Sarah Johnson</p>
+                <span class="activity-time">2 hours ago</span>
+              </div>
+              <div class="activity-amount positive">+$150.00</div>
+            </div>
+            
+            <div class="activity-item">
+              <div class="activity-icon game">
+                <i class="fas fa-gamepad"></i>
+              </div>
+              <div class="activity-details">
+                <h4>Game Win</h4>
+                <p>Lucky Spin Tournament</p>
+                <span class="activity-time">5 hours ago</span>
+              </div>
+              <div class="activity-amount positive">+$89.30</div>
+            </div>
+            
+            <div class="activity-item">
+              <div class="activity-icon sent">
+                <i class="fas fa-arrow-up"></i>
+              </div>
+              <div class="activity-details">
+                <h4>Money Sent</h4>
+                <p>To Mike Wilson</p>
+                <span class="activity-time">1 day ago</span>
+              </div>
+              <div class="activity-amount negative">-$75.00</div>
+            </div>
+            
+            <div class="activity-item">
+              <div class="activity-icon lending">
+                <i class="fas fa-handshake"></i>
+              </div>
+              <div class="activity-details">
+                <h4>Lending Interest</h4>
+                <p>Monthly return</p>
+                <span class="activity-time">2 days ago</span>
+              </div>
+              <div class="activity-amount positive">+$12.45</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Games Section -->
+        <div class="games-section">
+          <div class="section-header">
+            <h2>Featured Games</h2>
+            <button class="btn-outline">View All Games</button>
+          </div>
+          
+          <div class="games-grid">
+            <div class="game-card">
+              <div class="game-image">
+                <img src="https://images.pexels.com/photos/163064/play-stone-network-networked-interactive-163064.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Lucky Spin" />
+                <div class="game-overlay">
+                  <button class="btn-primary">Play Now</button>
+                </div>
+              </div>
+              <div class="game-info">
+                <h3>Lucky Spin</h3>
+                <p>Spin to win up to $500</p>
+                <div class="game-stats">
+                  <span class="players">1,234 playing</span>
+                  <span class="prize">Prize: $2,500</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="game-card">
+              <div class="game-image">
+                <img src="https://images.pexels.com/photos/1040157/pexels-photo-1040157.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Card Master" />
+                <div class="game-overlay">
+                  <button class="btn-primary">Play Now</button>
+                </div>
+              </div>
+              <div class="game-info">
+                <h3>Card Master</h3>
+                <p>Test your card skills</p>
+                <div class="game-stats">
+                  <span class="players">856 playing</span>
+                  <span class="prize">Prize: $1,200</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="game-card">
+              <div class="game-image">
+                <img src="https://images.pexels.com/photos/1111597/pexels-photo-1111597.jpeg?auto=compress&cs=tinysrgb&w=300&h=200&fit=crop" alt="Number Quest" />
+                <div class="game-overlay">
+                  <button class="btn-primary">Play Now</button>
+                </div>
+              </div>
+              <div class="game-info">
+                <h3>Number Quest</h3>
+                <p>Math-based challenges</p>
+                <div class="game-stats">
+                  <span class="players">567 playing</span>
+                  <span class="prize">Prize: $800</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lending Opportunities -->
+        <div class="lending-section">
+          <div class="section-header">
+            <h2>Lending Opportunities</h2>
+            <button class="btn-outline">View All</button>
+          </div>
+          
+          <div class="lending-grid">
+            <div class="lending-card">
+              <div class="borrower-info">
+                <img src="https://images.pexels.com/photos/1222271/pexels-photo-1222271.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop&crop=face" alt="Borrower" class="borrower-avatar" />
+                <div class="borrower-details">
+                  <h4>Alex Thompson</h4>
+                  <div class="credit-score">
+                    <span>Credit Score: </span>
+                    <span class="score excellent">850</span>
+                  </div>
+                </div>
+              </div>
+              <div class="loan-details">
+                <div class="loan-amount">$5,000</div>
+                <div class="loan-terms">
+                  <span>12 months</span>
+                  <span class="interest-rate">8.5% APR</span>
+                </div>
+                <p class="loan-purpose">Home improvement project</p>
+              </div>
+              <button class="btn-primary">Lend Now</button>
+            </div>
+            
+            <div class="lending-card">
+              <div class="borrower-info">
+                <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=100&h=100&fit=crop&crop=face" alt="Borrower" class="borrower-avatar" />
+                <div class="borrower-details">
+                  <h4>Maria Garcia</h4>
+                  <div class="credit-score">
+                    <span>Credit Score: </span>
+                    <span class="score good">720</span>
+                  </div>
+                </div>
+              </div>
+              <div class="loan-details">
+                <div class="loan-amount">$2,500</div>
+                <div class="loan-terms">
+                  <span>6 months</span>
+                  <span class="interest-rate">12.0% APR</span>
+                </div>
+                <p class="loan-purpose">Small business expansion</p>
+              </div>
+              <button class="btn-primary">Lend Now</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <div class="footer-logo">
+              <i class="fas fa-coins"></i>
+              <span>PesaHub</span>
+            </div>
+            <p>Your trusted financial companion for sending money, playing games, and peer-to-peer lending.</p>
+          </div>
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="/">Home</a></li>
+              <li><a href="/page2.html">Dashboard</a></li>
+              <li><a href="#support">Support</a></li>
+              <li><a href="#privacy">Privacy</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 PesaHub. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

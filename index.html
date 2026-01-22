@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>PesaHub - Send, Play, Borrow Money</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="PesaHub - Your all-in-one financial platform for sending money, playing to win, and peer-to-peer lending" />
+    <link rel="stylesheet" href="styles.css" />
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+    <script type="module" src="script.js"></script>
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <i class="fas fa-coins"></i>
+          <span>PesaHub</span>
+        </div>
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+          <button class="btn-secondary" id="loginBtn">Login</button>
+          <button class="btn-primary" id="signupBtn">Sign Up</button>
+        </div>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="hero-container">
+        <div class="hero-content">
+          <h1 class="hero-title">Your Money, <span class="gradient-text">Your Way</span></h1>
+          <p class="hero-subtitle">Send money instantly, play exciting games to win cash, and access peer-to-peer lending - all in one secure platform.</p>
+          <div class="hero-actions">
+            <button class="btn-primary btn-large">Get Started</button>
+            <button class="btn-outline btn-large">
+              <i class="fas fa-play"></i>
+              Watch Demo
+            </button>
+          </div>
+          <div class="hero-stats">
+            <div class="stat">
+              <span class="stat-number">50K+</span>
+              <span class="stat-label">Active Users</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">$2M+</span>
+              <span class="stat-label">Transferred</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">99.9%</span>
+              <span class="stat-label">Uptime</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="phone-mockup">
+            <div class="phone-screen">
+              <div class="app-interface">
+                <div class="balance-card">
+                  <span class="balance-label">Available Balance</span>
+                  <span class="balance-amount">$1,234.56</span>
+                </div>
+                <div class="quick-actions">
+                  <div class="action-btn">
+                    <i class="fas fa-paper-plane"></i>
+                    <span>Send</span>
+                  </div>
+                  <div class="action-btn">
+                    <i class="fas fa-gamepad"></i>
+                    <span>Play</span>
+                  </div>
+                  <div class="action-btn">
+                    <i class="fas fa-hand-holding-usd"></i>
+                    <span>Borrow</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Services</h2>
+          <p>Everything you need for your financial journey</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-paper-plane"></i>
+            </div>
+            <h3>Send Money</h3>
+            <p>Transfer money instantly to friends, family, or businesses with low fees and real-time notifications.</p>
+            <ul class="service-features">
+              <li><i class="fas fa-check"></i> Instant transfers</li>
+              <li><i class="fas fa-check"></i> Low transaction fees</li>
+              <li><i class="fas fa-check"></i> Global reach</li>
+            </ul>
+            <button class="btn-outline">Learn More</button>
+          </div>
+          
+          <div class="service-card featured">
+            <div class="service-badge">Popular</div>
+            <div class="service-icon">
+              <i class="fas fa-gamepad"></i>
+            </div>
+            <h3>Play to Win</h3>
+            <p>Participate in exciting games and challenges to win real money. Fair play guaranteed with transparent algorithms.</p>
+            <ul class="service-features">
+              <li><i class="fas fa-check"></i> Daily tournaments</li>
+              <li><i class="fas fa-check"></i> Skill-based games</li>
+              <li><i class="fas fa-check"></i> Instant payouts</li>
+            </ul>
+            <button class="btn-primary">Start Playing</button>
+          </div>
+          
+          <div class="service-card">
+            <div class="service-icon">
+              <i class="fas fa-hand-holding-usd"></i>
+            </div>
+            <h3>Peer Lending</h3>
+            <p>Borrow money from verified lenders or lend to earn attractive returns. Secure and transparent process.</p>
+            <ul class="service-features">
+              <li><i class="fas fa-check"></i> Competitive rates</li>
+              <li><i class="fas fa-check"></i> Flexible terms</li>
+              <li><i class="fas fa-check"></i> Credit scoring</li>
+            </ul>
+            <button class="btn-outline">Explore</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+      <div class="container">
+        <div class="section-header">
+          <h2>How It Works</h2>
+          <p>Get started in three simple steps</p>
+        </div>
+        <div class="steps-container">
+          <div class="step">
+            <div class="step-number">1</div>
+            <div class="step-content">
+              <h3>Create Account</h3>
+              <p>Sign up with your email and verify your identity for secure transactions.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-number">2</div>
+            <div class="step-content">
+              <h3>Add Funds</h3>
+              <p>Link your bank account or card to add money to your PesaHub wallet.</p>
+            </div>
+          </div>
+          <div class="step">
+            <div class="step-number">3</div>
+            <div class="step-content">
+              <h3>Start Using</h3>
+              <p>Send money, play games, or access lending services instantly.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+      <div class="container">
+        <div class="features-grid">
+          <div class="feature-item">
+            <i class="fas fa-shield-alt"></i>
+            <h4>Bank-Level Security</h4>
+            <p>Your money and data are protected with enterprise-grade encryption.</p>
+          </div>
+          <div class="feature-item">
+            <i class="fas fa-clock"></i>
+            <h4>24/7 Support</h4>
+            <p>Get help whenever you need it with our round-the-clock customer service.</p>
+          </div>
+          <div class="feature-item">
+            <i class="fas fa-mobile-alt"></i>
+            <h4>Mobile First</h4>
+            <p>Optimized for mobile devices with a seamless user experience.</p>
+          </div>
+          <div class="feature-item">
+            <i class="fas fa-chart-line"></i>
+            <h4>Real-time Analytics</h4>
+            <p>Track your spending, earnings, and lending performance in real-time.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="about-content">
+          <div class="about-text">
+            <h2>About PesaHub</h2>
+            <p>PesaHub is revolutionizing the way people interact with money. Our platform combines the convenience of digital payments, the excitement of gaming, and the accessibility of peer-to-peer lending into one comprehensive solution.</p>
+            <p>Founded in 2024, we're committed to financial inclusion and making money management fun, secure, and accessible to everyone.</p>
+            <div class="about-stats">
+              <div class="about-stat">
+                <span class="stat-number">50,000+</span>
+                <span class="stat-label">Happy Users</span>
+              </div>
+              <div class="about-stat">
+                <span class="stat-number">$2M+</span>
+                <span class="stat-label">Total Transactions</span>
+              </div>
+              <div class="about-stat">
+                <span class="stat-number">15+</span>
+                <span class="stat-label">Countries Served</span>
+              </div>
+            </div>
+          </div>
+          <div class="about-image">
+            <img src="https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Team collaboration" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="container">
+        <div class="section-header">
+          <h2>Get In Touch</h2>
+          <p>Have questions? We'd love to hear from you</p>
+        </div>
+        <div class="contact-content">
+          <div class="contact-info">
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <h4>Email Us</h4>
+                <p>support@pesahub.com</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <h4>Call Us</h4>
+                <p>+1 (555) 123-4567</p>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <h4>Visit Us</h4>
+                <p>123 Financial District<br>New York, NY 10004</p>
+              </div>
+            </div>
+          </div>
+          <form class="contact-form">
+            <div class="form-group">
+              <input type="text" placeholder="Your Name" required />
+            </div>
+            <div class="form-group">
+              <input type="email" placeholder="Your Email" required />
+            </div>
+            <div class="form-group">
+              <textarea placeholder="Your Message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn-primary">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <div class="footer-logo">
+              <i class="fas fa-coins"></i>
+              <span>PesaHub</span>
+            </div>
+            <p>Your trusted financial companion for sending money, playing games, and peer-to-peer lending.</p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-facebook"></i></a>
+              <a href="#"><i class="fab fa-twitter"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+              <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+          </div>
+          <div class="footer-section">
+            <h4>Services</h4>
+            <ul>
+              <li><a href="#">Send Money</a></li>
+              <li><a href="#">Play Games</a></li>
+              <li><a href="#">Peer Lending</a></li>
+              <li><a href="#">Mobile App</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Press</a></li>
+              <li><a href="#">Blog</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Support</h4>
+            <ul>
+              <li><a href="#">Help Center</a></li>
+              <li><a href="#">Contact Us</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 PesaHub. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Login to PesaHub</h2>
+        <form class="auth-form">
+          <div class="form-group">
+            <input type="email" placeholder="Email Address" required />
+          </div>
+          <div class="form-group">
+            <input type="password" placeholder="Password" required />
+          </div>
+          <button type="submit" class="btn-primary btn-full">Login</button>
+          <p class="auth-link">Don't have an account? <a href="#" id="switchToSignup">Sign up</a></p>
+        </form>
+      </div>
+    </div>
+
+    <!-- Signup Modal -->
+    <div id="signupModal" class="modal">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <h2>Join PesaHub</h2>
+        <form class="auth-form">
+          <div class="form-group">
+            <input type="text" placeholder="Full Name" required />
+          </div>
+          <div class="form-group">
+            <input type="email" placeholder="Email Address" required />
+          </div>
+          <div class="form-group">
+            <input type="password" placeholder="Password" required />
+          </div>
+          <div class="form-group">
+            <input type="password" placeholder="Confirm Password" required />
+          </div>
+          <button type="submit" class="btn-primary btn-full">Create Account</button>
+          <p class="auth-link">Already have an account? <a href="#" id="switchToLogin">Login</a></p>
+        </form>
+      </div>
+    </div>
+  </body>
+</html>
